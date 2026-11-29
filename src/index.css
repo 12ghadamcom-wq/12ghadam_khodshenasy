@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+}
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%); /* For RTL, moving right by 50% */
+  }
+}
+.animate-marquee {
+  animation: marquee 15s linear infinite;
+}
+.animate-marquee:hover, .animate-marquee:active {
+  animation-play-state: paused;
+}

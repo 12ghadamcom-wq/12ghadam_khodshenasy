@@ -1,0 +1,6 @@
+{
+  "name": "آگاهی و خودشناسی",
+  "description": "12 قدم نوین خودشناسی یک محیط کاربرپسند برای ثبت و ضبط مراحل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
